@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎬 Movie Information Extractor
 
 A Streamlit application powered by **LangChain**, **Mistral AI**, and **Pydantic** that extracts structured movie information from a paragraph using a Large Language Model (LLM).
@@ -120,3 +121,7 @@ http://localhost:8501
 ## 📄 License
 
 This project is intended for educational and learning purposes.
+=======
+# Movie-Information-Extractor
+An AI-powered movie information extractor built with Python, Streamlit, and the OMDb API to fetch detailed movie information, ratings, cast, plot, and posters through an interactive web interface.
+>>>>>>> 175c06e5c0f45073eb940d40e53252744227280b
